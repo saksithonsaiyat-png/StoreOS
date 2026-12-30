@@ -1,0 +1,39 @@
+{
+  "name": "storeos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/data.mjs",
+    "test:browser": "node tests/sale.mjs && node tests/operations.mjs && node tests/routes.mjs",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^6.0.2",
+    "@fontsource/noto-sans-thai": "^6.0.1",
+    "lucide-react": "^1.97.0",
+    "motion": "^15.0.4",
+    "next": "^16.5.3",
+    "papaparse": "^5.7.2",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}
